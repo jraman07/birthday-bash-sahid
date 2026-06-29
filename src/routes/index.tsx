@@ -296,13 +296,37 @@ type Photo = { src: string; caption: string; rot: number };
 
 function GallerySection() {
   const initial: Photo[] = [
-    { src: mem1.url, caption: "That bougainvillea tunnel — you, in soft winter light.", rot: -4 },
-    { src: mem2.url, caption: "Us. Same path, same warmth, same favourite person.", rot: 3 },
-    { src: mem3.url, caption: "Mossy walls behind you, sunshine all over your smile.", rot: -2 },
-    { src: mem4.url, caption: "A night in, golden hour in your eyes.", rot: 5 },
-    { src: mem5.url, caption: "Hand in hand — the only headline I needed that day.", rot: -3 },
-    { src: mem6.url, caption: "Under the bougainvillea arch — pink petals, your brighter smile.", rot: 2 },
-  ];
+  { 
+    src: "/w001.png", 
+    caption: "That bougainvilleea tunnel – you, in soft winter light.", 
+    rot: 0 
+  },
+  { 
+    src: "/w002.png", 
+    caption: "Us. Same path, same warmth, same favourite person.", 
+    rot: 0 
+  },
+  { 
+    src: "/w003.png", 
+    caption: "Mossy walls behind you, sunshine all over your smile.", 
+    rot: 0 
+  },
+  { 
+    src: "/w004.png", 
+    caption: "A night in, golden hour in your eyes.", 
+    rot: 5 
+  },
+  { 
+    src: "/w005.png", 
+    caption: "Hand in hand – the only headline I needed that day.", 
+    rot: 0 
+  },
+  { 
+    src: "/w006.png", 
+    caption: "Under the bougainvillea arch – pink petals, your bright...", 
+    rot: 0 
+  }
+];
   const [photos, setPhotos] = useState(initial);
   const [open, setOpen] = useState<number | null>(null);
 
